@@ -1,54 +1,273 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset='utf-8'>
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammad Alvin Adji Pamungkas — Senior Software Engineer</title>
+  <meta name="description" content="Curriculum Vitae &amp; Portfolio of Mohammad Alvin Adji Pamungkas, Senior Software Engineer specializing in Odoo ERP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="site-name">M. Alvin Adji Pamungkas</a>
 
-    <link rel="stylesheet" type="text/css" href="stylesheets/stylesheet.css" media="screen">
-    <link rel="stylesheet" type="text/css" href="stylesheets/github-dark.css" media="screen">
-    <link rel="stylesheet" type="text/css" href="stylesheets/print.css" media="print">
+      <nav class="nav" id="navMenu" aria-label="Primary">
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
 
-    <title>Alvinadjie.GitHub.io by alvinadjie</title>
-  </head>
-
-  <body>
-
-    <header>
-      <div class="container">
-        <h1>Alvinadjie.GitHub.io</h1>
-        <h2></h2>
-
-        <section id="downloads">
-          <a href="https://github.com/alvinadjie" class="btn btn-github"><span class="icon"></span>View on GitHub</a>
-        </section>
+      <div class="header-controls">
+        <button type="button" class="text-btn" id="langToggle" aria-label="Switch language">ID</button>
+        <button type="button" class="text-btn" id="printBtn" data-i18n="nav.pdf">PDF</button>
+        <button type="button" class="text-btn mobile-only" id="menuBtn" aria-expanded="false" aria-label="Menu">Menu</button>
       </div>
-    </header>
-
-    <div class="container">
-      <section id="main_content">
-        <h2>
-<a id="hy-im-alvinadjie-welcome-to-my-github-page" class="anchor" href="#hy-im-alvinadjie-welcome-to-my-github-page" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Hy I'm Alvinadjie Welcome to My Github Page.</h2>
-
-<h1>
-<a id="lets-code-together-" class="anchor" href="#lets-code-together-" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Let's Code Together !!!</h1>
-
-<h3>
-<a id="dian-nuswantoro-university" class="anchor" href="#dian-nuswantoro-university" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Dian Nuswantoro University</h3>
-
-<h3>
-<a id="computer-science" class="anchor" href="#computer-science" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Computer Science</h3>
-
-<h3>
-<a id="front-end-developer" class="anchor" href="#front-end-developer" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Front-End Developer</h3>
-
-<h2>
-<a id="support-or-contact" class="anchor" href="#support-or-contact" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Support or Contact</h2>
-
-<p>visit <a href="adjiepamungkass.blogspot.com">My Blog</a> <br>
-Email : <a href="mailto:alvinadjie@gmail.com">alvinadjie@gmail.com</a> </p>
-      </section>
     </div>
+  </header>
 
-    
-  </body>
+  <main id="top" class="container">
+    <!-- Intro / Hero -->
+    <section class="intro">
+      <div class="intro-main">
+        <p class="mono-label" data-i18n="hero.role">Senior Software Engineer &mdash; Odoo ERP</p>
+        <h1>Mohammad Alvin Adji Pamungkas</h1>
+        <p class="lead" data-i18n="hero.summary">
+          Software engineer based in Indonesia with experience since 2017 building, migrating, and leading Odoo ERP implementations (v9 to v19 Enterprise &amp; Community) for companies across Indonesia, Hong Kong, Japan, Australia, Vietnam, and Malaysia.
+        </p>
+      </div>
+
+      <aside class="intro-aside">
+        <div class="portrait-wrap">
+          <img src="assets/profile.jpg" alt="Mohammad Alvin Adji Pamungkas" class="portrait" width="400" height="400" />
+        </div>
+
+        <dl class="intro-meta">
+          <div class="meta-row">
+            <dt data-i18n="meta.current">Current</dt>
+            <dd>Goja Solutions (Sep 2025 – Now)</dd>
+          </div>
+          <div class="meta-row">
+            <dt data-i18n="meta.location">Nationality</dt>
+            <dd>Indonesia</dd>
+          </div>
+          <div class="meta-row">
+            <dt>Email</dt>
+            <dd><a href="mailto:alvinadjie@gmail.com">alvinadjie@gmail.com</a></dd>
+          </div>
+          <div class="meta-row">
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/alvinadjie/" target="_blank" rel="noopener noreferrer">@alvinadjie</a></dd>
+          </div>
+          <div class="meta-row">
+            <dt>LinkedIn</dt>
+            <dd><a href="https://www.linkedin.com/in/alvinadjie/" target="_blank" rel="noopener noreferrer">in/alvinadjie</a></dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="section-head">
+        <h2 data-i18n="exp.title">Experience</h2>
+        <span class="mono-muted">2017 – Present</span>
+      </div>
+
+      <div class="exp-list">
+        <article class="exp-row">
+          <div class="exp-left">
+            <span class="exp-period">Sep 2025 – Now</span>
+            <span class="exp-company">Goja Solutions</span>
+          </div>
+          <div class="exp-right">
+            <h3>Senior Software Engineer</h3>
+            <ul class="clean-list">
+              <li><strong>PT Indo Internet TBK</strong> — Odoo 14 EE</li>
+              <li><strong>YKP BRI</strong> — Odoo 19 EE</li>
+              <li><strong>Jaya Abadi Group</strong> — Migrate Odoo 16 EE to Odoo 19 EE</li>
+              <li><strong>Northeast HK</strong> — Implementation Odoo 17 EE</li>
+              <li><strong>Lavalen</strong> — Odoo 17 EE</li>
+              <li><strong>PT Ekatama Citra Sukses</strong> — Odoo 17 EE</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-left">
+            <span class="exp-period">2020 – Now</span>
+            <span class="exp-company">Freelance</span>
+          </div>
+          <div class="exp-right">
+            <h3>Software Engineer</h3>
+            <ul class="clean-list">
+              <li><strong>PT Thomas Maritim</strong> — Odoo 17 EE Implementation</li>
+              <li><strong>Japfa Comfeed</strong> — Odoo 19 Technical Training</li>
+              <li><strong>PLJ Indonesia</strong> — Odoo 14 Implementation</li>
+              <li><strong>Pusdiklatkar DKI Jakarta</strong> — Odoo 14 Implementation</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-left">
+            <span class="exp-period">Mar 2022 – Sep 2025</span>
+            <span class="exp-company">Nurosoft Consulting</span>
+          </div>
+          <div class="exp-right">
+            <h3>Lead Software Engineer</h3>
+            <ul class="clean-list">
+              <li><strong>Digital Edge Hongkong</strong> — Odoo 14E Implementation (2022)</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-left">
+            <span class="exp-period">Feb 2024 – Jul 2024</span>
+            <span class="exp-company">MIKTI</span>
+          </div>
+          <div class="exp-right">
+            <h3>Student Mentor</h3>
+            <ul class="clean-list">
+              <li><strong>Bootcamp Kampus Merdeka</strong> — Data Science Class</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-left">
+            <span class="exp-period">Jul 2017 – Mar 2022</span>
+            <span class="exp-company">Portcities</span>
+          </div>
+          <div class="exp-right">
+            <h3>Software Engineer</h3>
+            <ul class="clean-list two-col">
+              <li><strong>Aeon DSPT Japan</strong> — Odoo 13E (Jan 2022)</li>
+              <li><strong>Floveyor Australia</strong> — Odoo 14E (Jan 2021)</li>
+              <li><strong>Surya Bumi Permata</strong> — Technical Leader (Mar 2020)</li>
+              <li><strong>Bina Busana Internusa</strong> — Odoo 12 Community Implementation (Jan 2020)</li>
+              <li><strong>GBC Engineering Vietnam</strong> — Technical Leader (Jan 2020)</li>
+              <li><strong>PT SanQua Multi Internasional</strong> — Odoo 13 Implementation (Oct 2019)</li>
+              <li><strong>PT Yellu Mutiara</strong> — Odoo 12 E Implementation (Sep 2019)</li>
+              <li><strong>NEST Family Reflexology &amp; Spa</strong> — Odoo 11 CE POS Implementation (Apr 2019)</li>
+              <li><strong>PT. Daese Garmin</strong> — Odoo 12 Enterprise Implementation (Mar 2019)</li>
+              <li><strong>PT. PMKI</strong> — Technical Leader, Odoo 12 E (Mar 2019)</li>
+              <li><strong>Nailtural Spa Hong Kong</strong> — Technical Leader, ERP Project (Feb 2019)</li>
+              <li><strong>Tempo Scan Pacific</strong> — Odoo 12 Implementation (Nov 2018)</li>
+              <li><strong>Jasutra Motor</strong> — ERP Project (Nov 2018)</li>
+              <li><strong>Dwi Putra Perkasa (Sritex Group)</strong> — ERP Project (Sep 2018)</li>
+              <li><strong>AEON Malaysia</strong> — Intranet App (Jul 2018)</li>
+              <li><strong>Paragon Technology and Innovation</strong> — Odoo 9 C Purchase + Accounting (Nov 2017 – Jul 2019)</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Project Index -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <h2 data-i18n="proj.title">Project Index</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+          <button type="button" class="tab active" data-filter="all">All (<span id="projectCount">0</span>)</button>
+          <button type="button" class="tab" data-filter="odoo-modern">Odoo 16–19</button>
+          <button type="button" class="tab" data-filter="odoo-mid">Odoo 13–14</button>
+          <button type="button" class="tab" data-filter="odoo-legacy">Odoo 9–12</button>
+          <button type="button" class="tab" data-filter="lead">Tech Lead</button>
+          <button type="button" class="tab" data-filter="mentor">Training</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="project-table">
+          <thead>
+            <tr>
+              <th data-i18n="col.period">Period</th>
+              <th data-i18n="col.client">Client / Project</th>
+              <th data-i18n="col.scope">Scope</th>
+              <th data-i18n="col.company">Company</th>
+            </tr>
+          </thead>
+          <tbody id="projectRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="section-head">
+        <h2 data-i18n="skills.title">Skills</h2>
+      </div>
+
+      <dl class="skills-table">
+        <div class="skill-row">
+          <dt data-i18n="skills.prog">Programming</dt>
+          <dd>Python, PHP, JavaScript, Git</dd>
+        </div>
+        <div class="skill-row">
+          <dt data-i18n="skills.db">Database</dt>
+          <dd>PostgreSQL, MySQL</dd>
+        </div>
+        <div class="skill-row">
+          <dt data-i18n="skills.os">Operating System</dt>
+          <dd>Linux, Windows</dd>
+        </div>
+        <div class="skill-row">
+          <dt data-i18n="skills.software">Software</dt>
+          <dd>Odoo, VSCode, Git, Excel, Tableau, Inkscape, Canva</dd>
+        </div>
+        <div class="skill-row">
+          <dt data-i18n="skills.lang">Languages</dt>
+          <dd>Indonesia, English</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="section-head">
+        <h2 data-i18n="contact.title">Contact</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <p class="contact-lead" data-i18n="contact.desc">
+            Open to Odoo ERP consulting, version migration, enterprise implementation, and technical training.
+          </p>
+        </div>
+        <div class="contact-links">
+          <div class="contact-line">
+            <span class="mono-muted">Email</span>
+            <a href="mailto:alvinadjie@gmail.com">alvinadjie@gmail.com</a>
+            <button type="button" class="copy-link" data-copy="alvinadjie@gmail.com">Copy</button>
+          </div>
+          <div class="contact-line">
+            <span class="mono-muted">Instagram</span>
+            <a href="https://www.instagram.com/alvinadjie/" target="_blank" rel="noopener noreferrer">@alvinadjie</a>
+          </div>
+          <div class="contact-line">
+            <span class="mono-muted">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/alvinadjie/" target="_blank" rel="noopener noreferrer">linkedin.com/in/alvinadjie</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Mohammad Alvin Adji Pamungkas</span>
+      <span class="mono-muted">Indonesia &middot; <span id="yearNow"></span></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
